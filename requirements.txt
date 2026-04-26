@@ -1,0 +1,7 @@
+numpy
+sympy
+prompt_toolkit
+readchar
+scipy
+colorama
+pygame

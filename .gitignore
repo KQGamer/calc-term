@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+wheels/
+.installed.cfg
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Persistent save data (user-specific, should not be shared)
+state.json
+vector_value.json
+matrix_value.json
+speed_scores.json
+
+# Audio assets (large binary files — store separately or in releases)
+*.mp3
+*.wav
+*.ogg
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
